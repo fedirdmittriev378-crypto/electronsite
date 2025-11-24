@@ -1,0 +1,10 @@
+{
+    "main": {
+        "threads": "500",
+        "retry": false,
+        "deep": true,
+        "external": false,
+        "level": "1",
+        "input": ""
+    }
+}
